@@ -1,0 +1,28 @@
+relay_url = "https://epiphan-relay.qub.ac.uk"
+request_timeout_seconds = 5
+verify_tls = true
+
+# File-based mTLS certificate paths deployed by Intune or device policy.
+# Leave blank if TLS client identity is supplied by another managed mechanism.
+client_cert_path = "C:\\ProgramData\\QUB\\EpiphanShortcuts\\certs\\client.pem"
+client_key_path = "C:\\ProgramData\\QUB\\EpiphanShortcuts\\certs\\client.key"
+
+hotkey_debounce_ms = 750
+
+[indicator]
+enabled = true
+
+# busylight_core directly controls Kuando Alpha/Omega where available.
+# Use "command" or "http" if QUB wants to bridge to an existing local light service.
+# Valid values are "auto", "busylight_core", "command", and "http".
+# Light colours: red = recording, yellow/orange = paused, grey = stopped/ready, blue = error.
+driver = "busylight_core"
+blink_on_change = true
+
+# Example command hook:
+# driver = "command"
+# command = ["C:\\Program Files\\QUB\\LightBridge\\lightbridge.exe", "--state", "{state}", "--colour", "{colour}"]
+
+# Example HTTP hook:
+# driver = "http"
+# http_url = "http://127.0.0.1:8989/light/state"

@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local secrets and environment files
+.env
+*.env
+server/.env
+
+# Build outputs
+build/
+dist/
+*.spec
+
+# Runtime data
+server/data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Local document QA/export artefacts
+docs/rendered_handover/
+docs/pdf_preview/
+*.tmp
+
+# Project export archives
+handover_exports/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
